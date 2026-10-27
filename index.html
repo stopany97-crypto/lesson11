@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // let fruits = ["мандарин","апельсин","яблоко"]
+        // //push() - добавляет в конец массива 
+        // fruits.pusn("киви")
+        // console.log(fruits);
+        // // pop() - удаляет последний элемент  массива
+        // fruits.pop()
+        // console.log(fruits);
+        // //unshift() - добавляет элемент в начало
+        // fruits.unshift("ghost","limon")
+        // console.log(fruits);
+        // //shift() - удаляет элемент с начало массива
+        // fruits.shift()
+        // console.log(fruits);
+        
+
+
+        //forEach - перебирает элементы массива 
+        // let cars = ["mersedes","bmw","audi"];
+        
+        // cars.forEach((elem , index , array)=>{
+        //     console.log(elem , index , array);
+            
+        // })
+
+        //map() - перебирает элементы массива и возвращает новый массив с этими элементами 
+        // let cars = ["mersedes","bmw","audi"];
+        // console.log(cars);
+        
+        // let result = cars.map((elem)=>{
+        //     return elem + " " + "машина"
+        // })
+        // console.log(result);
+        
+        // let result2 = cars.map((elem)=>{ return elem + " " + "машина" })
+        // console.log(result);
+        
+        let fruits = ["apple","banana","kiwi"]
+        let result2 =  fruits.map((elem,index,array) =>{
+            return index + ":"+ elem
+        })
+        console.log(result2);
+        
+        
+    </script>
+
+</body>
+</html>
